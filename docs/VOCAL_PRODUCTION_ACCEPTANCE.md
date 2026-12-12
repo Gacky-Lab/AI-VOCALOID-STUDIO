@@ -33,4 +33,4 @@ python tools/verify_frequency_book.py audit.xlsx before.csv after.csv --frames 3
 
 [システム設計の品質ゲート](design.md) · [英語曲の実機検証](case-studies/morning/README.md)
 
-版ごとの記録には[制作自己チェックシート](VOCAL_SELF_CHECK.md)を使う。
+聴こえ方から修正箇所を絞るときは[ボカロ調声の判断軸](VOCAL_REVISION_GUIDE.md)を参照する。版ごとの記録には[制作自己チェックシート](VOCAL_SELF_CHECK.md)を使う。
