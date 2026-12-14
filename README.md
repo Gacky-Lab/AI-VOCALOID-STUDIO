@@ -1,5 +1,13 @@
 # AI VOCALOID STUDIO
 
+## Sunoの歌声を初音ミク V6で再構成した例 / Vocal resynthesis
+
+「君がうつってる」ではVOCALOID7で主旋律を再合成し、648音の入り・持続・語尾を比較しました。
+
+Recalculate pitch changes in 648 lead notes from paired errors. The report also documents what we could verify about GPT-6.3 Astra and Codex.
+
+[技術レポート](https://github.com/Gacky-Lab/Gacky-Lab/blob/main/docs/music-videos/suno-miku/README.md) · [English report](https://github.com/Gacky-Lab/Gacky-Lab/blob/main/docs/music-videos/suno-miku/REPORT.en.md) · [CSV](https://github.com/Gacky-Lab/Gacky-Lab/blob/main/docs/music-videos/suno-miku/pitch-errors.csv) · [Python](https://github.com/Gacky-Lab/Gacky-Lab/blob/main/docs/music-videos/suno-miku/recount.py)
+
 ## キミガオトす星のカケラ / Gacky-Lab feat. 初音ミク
 
 [![初音ミク・ダンスMVを再生（横型60秒）](docs/case-studies/kakera/dance-mv/cover.jpg)](https://raw.githubusercontent.com/Gacky-Lab/AI-VOCALOID-STUDIO/d6dfab34960c621730030a501c25708a9a8cf48a/docs/case-studies/kakera/dance-mv/Kakera-Miku-First-Chorus-X.mp4)
